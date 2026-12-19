@@ -1,0 +1,28 @@
+{
+  "nama": "Jaringan rute kurir perumahan (data sintetis)",
+  "satuan_bobot": "menit",
+  "keterangan_simpul": {
+    "K": "Gudang Astro Express",
+    "A": "Cluster Australia",
+    "B": "Cluster East Asia",
+    "T": "Cluster West Europe",
+    "M": "Masjid Al Ikhlas",
+    "W": "lapangan bola",
+    "S": "Rumah Pelanggan"
+  },
+  "sumber_awal": "K",
+  "tujuan_utama": "S",
+  "sisi": [
+    ["K", "A", 4],
+    ["K", "B", 2],
+    ["A", "B", 5],
+    ["A", "T", 6],
+    ["B", "T", 3],
+    ["B", "M", 7],
+    ["T", "M", 2],
+    ["T", "W", 8],
+    ["M", "W", 4],
+    ["M", "S", 9],
+    ["W", "S", 3]
+  ]
+}
